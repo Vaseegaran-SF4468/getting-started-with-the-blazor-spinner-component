@@ -39,19 +39,25 @@ This sample demonstrates how to use the Syncfusion [Blazor Spinner](https://www.
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the startup project directory for the hosted application.
+3. Navigate to the `Server` project directory:
+
+```bash
+cd Server 
+```
+
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the application URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `GettingStarted.sln` — Visual Studio solution file containing the sample projects.
-- `Client/Pages/Index.razor` — Main sample page demonstrating Spinner types, custom styling, labels, visibility binding, and integration with Tab events.
+6. Open the local URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
