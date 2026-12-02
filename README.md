@@ -31,8 +31,7 @@ This sample demonstrates how to use the Syncfusion [Blazor Spinner](https://www.
 1. Clone or download this repository.
 2. Open the project (`GettingStarted.Server.csproj`) file.
 3. Restore all NuGet packages.
-4. Build the solution.
-5. Run the application using `Ctrl+F5`.
+4. Run the project.
 
 **Visual Studio Code**
 
