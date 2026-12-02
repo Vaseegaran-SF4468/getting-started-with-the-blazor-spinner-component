@@ -26,14 +26,13 @@ This sample demonstrates how to use the Syncfusion [Blazor Spinner](https://www.
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
-2. Open the `GettingStarted.sln` solution file.
+2. Open the project (`GettingStarted.Server.csproj`) file.
 3. Restore all NuGet packages.
-4. Ensure the appropriate startup project is selected for the hosted Blazor WebAssembly application.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the solution.
+5. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 
